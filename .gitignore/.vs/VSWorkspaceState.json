@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DialySmart.Domain",
+    "\\DialySmart.Domain\\Entities",
+    "\\DialySmart.Domain\\Enums",
+    "\\DialySmart.Domain\\Exceptions",
+    "\\DialySmart.Domain\\Interfaces"
+  ],
+  "SelectedNode": "\\DialySmart.Domain\\Interfaces\\Repositories",
+  "PreviewInSolutionExplorer": false
+}

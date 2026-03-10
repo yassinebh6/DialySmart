@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\seance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\seance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\predictionml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\predictionml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\planning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\planning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\mesureintradialytique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\mesureintradialytique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\maintenancegenerateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\maintenancegenerateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\generateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\generateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\facteurshap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\facteurshap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\centredialyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\centredialyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\bilanbiologique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\bilanbiologique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\alertebiologique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\alertebiologique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\administrationmedicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\administrationmedicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\entities\\absenceseance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\entities\\absenceseance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\valueobjects\\prediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\valueobjects\\prediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\valueobjects\\marqueursbiologiques.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\valueobjects\\marqueursbiologiques.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\valueobjects\\parametresseance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\valueobjects\\parametresseance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8DACC2-EB4B-4420-991F-44D022E4DD2A}|DialySmart.Infrastructure\\DialySmart.Infrastructure.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8DACC2-EB4B-4420-991F-44D022E4DD2A}|DialySmart.Infrastructure\\DialySmart.Infrastructure.csproj|solutionrelative:dialysmart.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE9E432-B925-4743-A801-460F44874341}|DialySmart.Application\\DialySmart.Application.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE9E432-B925-4743-A801-460F44874341}|DialySmart.Application\\DialySmart.Application.csproj|solutionrelative:dialysmart.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|c:\\users\\yassine\\desktop\\dev\\dialysmarts\\dialysmart.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DDEF19-F821-48C2-B630-F38587E63E9B}|DialySmart.Domain\\DialySmart.Domain.csproj|solutionrelative:dialysmart.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Permission.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Permission.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Permission.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:30:01.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Planning.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Planning.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Planning.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Planning.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Planning.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:22:58.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Predictionml.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Predictionml.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Predictionml.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Predictionml.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Predictionml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvxoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:24:22.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Prescription.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Prescription.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Prescription.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Prescription.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Prescription.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T01:26:47.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Seance.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Seance.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Seance.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Seance.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Seance.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:21:44.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Utilisateur.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T01:02:21.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Patient.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Patient.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Patient.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAxwBoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:20:05.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Notification.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Notification.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T21:46:22.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MesureIntradialytique.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\MesureIntradialytique.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\MesureIntradialytique.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\MesureIntradialytique.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\MesureIntradialytique.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:25:57.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MaintenanceGenerateur.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\MaintenanceGenerateur.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\MaintenanceGenerateur.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\MaintenanceGenerateur.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\MaintenanceGenerateur.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T01:22:12.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Generateur.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Generateur.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Generateur.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Generateur.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Generateur.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T00:46:17.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Facteurshap.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Facteurshap.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Facteurshap.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Facteurshap.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Facteurshap.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:27:59.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CentreDialyse.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\CentreDialyse.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\CentreDialyse.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\CentreDialyse.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\CentreDialyse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T00:38:25.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BilanBiologique.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\BilanBiologique.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\BilanBiologique.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\BilanBiologique.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\BilanBiologique.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA/wAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T21:58:55.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T04:44:42.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AlerteBiologique.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\AlerteBiologique.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\AlerteBiologique.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\AlerteBiologique.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\AlerteBiologique.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T01:18:34.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Administrationmedicament.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Administrationmedicament.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Administrationmedicament.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Administrationmedicament.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Administrationmedicament.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:27:05.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Absenceseance.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Absenceseance.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Entities\\Absenceseance.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Entities\\Absenceseance.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Entities\\Absenceseance.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:25:11.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Prediction.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Prediction.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\ValueObjects\\Prediction.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Prediction.cs",
+              "RelativeToolTip": "DialySmart.Domain\\ValueObjects\\Prediction.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:41:47.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Marqueursbiologiques.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Marqueursbiologiques.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\ValueObjects\\Marqueursbiologiques.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Marqueursbiologiques.cs",
+              "RelativeToolTip": "DialySmart.Domain\\ValueObjects\\Marqueursbiologiques.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:41:05.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Parametresseance.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Parametresseance.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\ValueObjects\\Parametresseance.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\ValueObjects\\Parametresseance.cs",
+              "RelativeToolTip": "DialySmart.Domain\\ValueObjects\\Parametresseance.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwBsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:40:17.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Enums\\Enums.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Enums\\Enums.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Enums\\Enums.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:35:36.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "DialySmart.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "DialySmart.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:04:25.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "DialySmart.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Application\\Class1.cs",
+              "RelativeToolTip": "DialySmart.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:03:58.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "DialySmart.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\yassine\\Desktop\\dev\\DialySmarts\\DialySmart.Domain\\Class1.cs",
+              "RelativeToolTip": "DialySmart.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:51.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

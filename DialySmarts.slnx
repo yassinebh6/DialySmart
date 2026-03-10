@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DialySmart.API/DialySmart.API.csproj" />
+  <Project Path="DialySmart.Application/DialySmart.Application.csproj" />
+  <Project Path="DialySmart.Domain/DialySmart.Domain.csproj" />
+  <Project Path="DialySmart.Infrastructure/DialySmart.Infrastructure.csproj" />
+</Solution>
